@@ -1,0 +1,7 @@
+# SAITS competitor (scripts/04_saits.py). Versions used in the study.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1
+pypots==0.7.1
+numpy==1.24.4
+pandas==2.0.3
+scipy==1.10.1

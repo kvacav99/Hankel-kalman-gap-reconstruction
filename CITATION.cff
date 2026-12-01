@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "gapfill: reconstruction of long gaps in half-hourly electricity demand records"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/kvacav99/Hankel-kalman-gap-reconstruction"
+authors:
+  - family-names: Vaca Vallejo
+    given-names: Kerly Mishell
+    orcid: "https://orcid.org/0000-0002-2650-6400"
+  - family-names: Giannini
+    given-names: Francesco
+    orcid: "https://orcid.org/0000-0001-5892-2049"
+  - family-names: Balseca Dahua
+    given-names: Braulio Paúl
+    orcid: "https://orcid.org/0000-0002-7111-7949"
+  - family-names: Vaca Barahona
+    given-names: Byron Ernesto
+    orcid: "https://orcid.org/0000-0002-3622-0668"
